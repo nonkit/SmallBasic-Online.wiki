@@ -1,5 +1,7 @@
 Welcome to the SmallBasic-Online wiki!  Wiki pages on this repository will be described in Japanese.  English document will be described on the original repository [sb/SmallBasic-Online](https://github.com/sb/SmallBasic-Online/wiki). 
 
+***
+
 SmallBasic-Online wiki へようこそ!
 
 このレポジトリーの wiki は日本語のドキュメントをまとめます。英語のドキュメントはオリジナルのレポジトリ [sb/SmallBasic-Online](https://github.com/sb/SmallBasic-Online/wiki) にまとめる予定です。
